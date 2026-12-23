@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Data
+data/raw/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ML / later phases
+mlruns/
+artifacts/
+*.pt
+*.pth
+
+# Local databases / runtime storage
+db.sqlite3
+qdrant_storage/
